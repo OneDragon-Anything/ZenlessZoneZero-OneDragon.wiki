@@ -8,7 +8,7 @@ Wiki内容都迁移到[这里](https://one-dragon.org/zzz/zh/home.html)啦
 
 ## 2.赞助
 
-如果喜欢本项目，可以为作者的赞助一点狗粮~
+如果喜欢本项目，可以为作者的赞助一点服务器维护费用~
 
 感谢 [小伙伴们的赞助](https://github.com/DoctorReid/OneDragon-Thanks)
 

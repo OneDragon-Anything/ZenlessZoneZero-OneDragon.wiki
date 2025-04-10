@@ -16,4 +16,4 @@ Wiki内容都迁移到[这里](https://onedragon-anything.github.io/zzz/zh/home.
 
 ## 3.[AI生成的项目结构图](https://github.com/DoctorReid/ZenlessZoneZero-OneDragon/blob/main/docs/project_tree/zh_CH.md)
 
-感谢[Comalot](https://github.com/123hi123)
+感谢[123hi123](https://github.com/123hi123)
